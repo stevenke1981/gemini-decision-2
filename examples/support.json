@@ -1,0 +1,16 @@
+{
+  "input": "我已付款，下載連結卻一直顯示 404。重新登入後還是無法下載。",
+  "questions": {
+    "paid": { "type": "noul", "instructions": "使用者是否明確表示已付款？" },
+    "queue": {
+      "type": "choice",
+      "instructions": "哪個團隊最適合解決這個問題？",
+      "criteria": { "billing": "付款失敗或帳務", "delivery": "檔案存取或交付失敗", "other": "其他" }
+    },
+    "impact": {
+      "type": "score",
+      "instructions": "判斷對使用者完成工作的影響。",
+      "criteria": ["不影響使用", "有替代做法", "目前無法完成"]
+    }
+  }
+}

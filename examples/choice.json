@@ -1,0 +1,5 @@
+{
+  "input": "The unit tests passed but the download link is broken.",
+  "instructions": "Which step needs attention?",
+  "criteria": { "test": "Automated tests", "delivery": "Artifact distribution" }
+}

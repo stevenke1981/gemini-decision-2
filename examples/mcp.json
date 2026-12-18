@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gemini-decision-2": {
+      "command": "node",
+      "args": ["/absolute/path/to/gemini-decision-2/bin/gemini-decision-2.js", "mcp"]
+    }
+  }
+}

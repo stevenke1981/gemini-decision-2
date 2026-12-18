@@ -1,0 +1,5 @@
+[mcp_servers.gemini_decision_2]
+command = "node"
+args = ["/absolute/path/to/gemini-decision-2/bin/gemini-decision-2.js", "mcp"]
+env_vars = ["GEMINI_API_KEY", "GOOGLE_API_KEY"]
+tool_timeout_sec = 60

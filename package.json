@@ -1,0 +1,17 @@
+{
+  "name": "gemini-decision-2",
+  "version": "0.1.0",
+  "description": "Gemini Decision 2 CLI and stdio MCP server for typed questions and agent routing",
+  "repository": "github:stevenke1981/gemini-decision-2",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.15.0" },
+  "bin": { "gemini-decision-2": "bin/gemini-decision-2.js" },
+  "files": ["bin", "src", "examples", "skills", "test", "README.md", "VERIFICATION.md"],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "doctor": "node bin/gemini-decision-2.js doctor",
+    "mcp": "node bin/gemini-decision-2.js mcp",
+    "bench": "node test/bench.js"
+  }
+}

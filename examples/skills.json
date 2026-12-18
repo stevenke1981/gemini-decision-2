@@ -1,0 +1,7 @@
+{
+  "task": "檢查一段影片的影音時間戳與編碼。",
+  "candidates": {
+    "media-inspect": "使用 ffprobe 檢查影音格式和時間戳",
+    "copy-edit": "修改文章用字"
+  }
+}

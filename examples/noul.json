@@ -1,0 +1,5 @@
+{
+  "input": "The build finished with zero errors.",
+  "instructions": "Did the build fail?",
+  "criteria": { "true_description": "At least one build error", "false_description": "Successful build" }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gemini Decision 2"
+  short_description: "Evaluate typed questions and route agent tasks"
+  default_prompt: "Use $gemini-decision-2 to classify a support ticket and rate its impact."

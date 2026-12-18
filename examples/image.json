@@ -1,0 +1,13 @@
+{
+  "input": [
+    { "type": "text", "text": "Inspect this color swatch." },
+    { "type": "image", "mime_type": "image/png", "data": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAIAAAAlC+aJAAAAb0lEQVR4nO3PAQkAAAyEwO9feoshgnABdLep8QUNyPEFDcjxBQ3I8QUNyPEFDcjxBQ3I8QUNyPEFDcjxBQ3I8QUNyPEFDcjxBQ3I8QUNyPEFDcjxBQ3I8QUNyPEFDcjxBQ3I8QUNyPEFDcjxBQ3IPanc8OLDQitxAAAAAElFTkSuQmCC" }
+  ],
+  "questions": {
+    "color": {
+      "type": "choice",
+      "instructions": "What is the dominant color of the swatch?",
+      "criteria": { "red": "Red", "blue": "Blue", "other": "Another color" }
+    }
+  }
+}
